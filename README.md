@@ -1,17 +1,11 @@
 # 👋 Hey, I'm Shivansh Tripathi!
 
-\<h3 align="center">AI Data Analyst | Software Developer | AI/ML Enthusiast\</h3>
+### AI Data Analyst | Software Developer | AI/ML Enthusiast
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/shivanshtripathi298-afk](https://github.com/shivanshtripathi298-afk)">
-&#x20;   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+useful+software+and+AI+solutions;Turning+data+into+actionable+insights;Exploring+AI%2C+ML+and+Full+Stack+Development;Always+learning.+Always+building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Building+useful+software+and+AI+solutions;Turning+data+into+actionable+insights;Exploring+AI%2C+ML+and+Full+Stack+Development;Always+learning.+Always+building)." alt="Typing SVG" />
-&#x20; \</a>
-\</p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+useful+software+and+AI+solutions;Turning+data+into+actionable+insights;Exploring+AI%2C+ML+and+Full+Stack+Development;Always+learning.+Always+building.)
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=shivanshtripathi298-afk&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=shivanshtripathi298-afk\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
-&#x20; \<img src="[https://img.shields.io/github/followers/shivanshtripathi298-afk?label=Followers&style=flat&color=blue](https://img.shields.io/github/followers/shivanshtripathi298-afk?label=Followers\&style=flat\&color=blue)" alt="GitHub Followers" />
-\</p>
+![Profile Views](https://komarev.com/ghpvc/?username=shivanshtripathi298-afk&label=Profile%20Views&color=0e75b6&style=flat)
+![Followers](https://img.shields.io/github/followers/shivanshtripathi298-afk?label=Followers&style=flat&color=blue)
 
 ---
 
@@ -19,19 +13,17 @@
 
 I'm an AI-focused Data Analyst with 3+ years of experience in data analytics, business intelligence, dashboard development and AI-powered applications.
 
-I enjoy working at the intersection of **data, artificial intelligence and software development** — building practical solutions that solve real-world problems.
+I enjoy working at the intersection of **data, artificial intelligence and software development**, building practical solutions that solve real-world problems.
 
 - 📊 Experienced in data analysis, business intelligence and visualization.
 - 🤖 Interested in Generative AI, LLMs, NLP and machine learning.
 - 💻 Building web applications, backend systems and intelligent tools.
-- 📈 Passionate about automation, data-driven decisions and problem-solving.
+- 📈 Passionate about automation and data-driven decision-making.
 - 🌱 Constantly exploring new technologies and improving my engineering skills.
 
 ---
 
 ## 🧩 Featured Projects
-
-A selection of projects covering business management, healthcare technology, distributed systems and developer tools.
 
 ### 01. CRM & ATS Management System
 
@@ -40,9 +32,9 @@ A centralized Customer Relationship Management and Applicant Tracking System des
 - Separate employer/owner and employee workflows.
 - AI-assisted candidate screening and resume analysis using Gemini.
 - Recruitment pipeline and task tracking.
-- Candidate matching and recruitment analytics.
+- Candidate management and recruitment analytics.
 
-**Focus:** CRM · ATS · Generative AI · Gemini · Data Analytics
+**Technologies:** CRM · ATS · Generative AI · Gemini · Data Analytics
 
 ### 02. Food Delivery Platform
 
@@ -51,11 +43,11 @@ A scalable backend platform designed to support customer, restaurant and deliver
 - Microservices-based backend architecture.
 - API Gateway and event-driven communication.
 - Order processing and delivery workflows.
-- PostgreSQL, Redis and Kafka-based infrastructure.
+- Distributed infrastructure using PostgreSQL, Redis and Kafka.
 
-**Focus:** NestJS · Microservices · Apache Kafka · PostgreSQL · Redis
+**Technologies:** NestJS · Microservices · Apache Kafka · PostgreSQL · Redis
 
-[Explore Repository →](https://github.com/shivanshtripathi298-afk/Food-Delivery)
+[View Repository](https://github.com/shivanshtripathi298-afk/Food-Delivery)
 
 ### 03. Post-Surgery Recovery Platform
 
@@ -66,70 +58,78 @@ A digital healthcare platform designed to support patients during post-operative
 - Diet and exercise adherence tracking.
 - Real-time communication and notification support.
 
-**Focus:** React Native · Expo · Next.js · Node.js · PostgreSQL · Socket.IO
+**Technologies:** React Native · Expo · Next.js · Node.js · PostgreSQL · Socket.IO
 
-[Explore Repository →](https://github.com/shivanshtripathi298-afk/Post-Surgery-Recovery)
+[View Repository](https://github.com/shivanshtripathi298-afk/Post-Surgery-Recovery)
 
 ### 04. CodeForge – Online Code Editor
 
-A browser-based coding environment that provides an interactive editor and online code execution capabilities.
+A browser-based coding environment with an interactive editor and online code execution capabilities.
 
 - Monaco Editor integration.
 - Syntax highlighting for supported programming languages.
 - Online code execution through Judge0.
 - Resizable editor and output workspace.
 
-**Focus:** React · TypeScript · Monaco Editor · Judge0 · Vite
+**Technologies:** React · TypeScript · Monaco Editor · Judge0 · Vite
 
-[Explore Repository →](https://github.com/shivanshtripathi298-afk/CodeForge)
+[View Repository](https://github.com/shivanshtripathi298-afk/CodeForge)
 
 ---
 
 ## 🛠️ Technology & Tools
 
-### Programming & Data
+**Programming & Data**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,r,mysql](https://skillicons.dev/icons?i=python,r,mysql)" /> \</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### AI, Machine Learning & Generative AI
+**AI, Machine Learning & Generative AI**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Machine%20Learning-Models-blue?style=for-the-badge](https://img.shields.io/badge/Machine%20Learning-Models-blue?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Generative%20AI-LLMs-purple?style=for-the-badge](https://img.shields.io/badge/Generative%20AI-LLMs-purple?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/LangChain-Framework-green?style=for-the-badge](https://img.shields.io/badge/LangChain-Framework-green?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Hugging%20Face-AI-yellow?style=for-the-badge](https://img.shields.io/badge/Hugging%20Face-AI-yellow?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/RAG-Applications-orange?style=for-the-badge](https://img.shields.io/badge/RAG-Applications-orange?style=for-the-badge)" />
-\</p>
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-Models-blue?style=for-the-badge)
+![Generative AI](https://img.shields.io/badge/Generative_AI-LLMs-purple?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-Framework-green?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-AI-yellow?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-Applications-orange?style=for-the-badge)
 
-### Data Analytics & Visualization
+**Data Analytics & Visualization**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)" />
-\</p>
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
 
-### Development & Infrastructure
+**Development & Infrastructure**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=react,nextjs,nodejs,nestjs,typescript,postgres,redis,docker,aws,git,github](https://skillicons.dev/icons?i=react,nextjs,nodejs,nestjs,typescript,postgres,redis,docker,aws,git,github)" /> \</p>
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=shivanshtripathi298-afk&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=shivanshtripathi298-afk\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Stats" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=shivanshtripathi298-afk&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=shivanshtripathi298-afk\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shivanshtripathi298-afk&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=shivanshtripathi298-afk&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=shivanshtripathi298-afk\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shivanshtripathi298-afk&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=shivanshtripathi298-afk&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 📈 Contribution Activity
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=shivanshtripathi298-afk&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=shivanshtripathi298-afk\&theme=tokyo-night\&hide_border=true)" alt="Contribution Activity Graph" />
-\</p>
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=shivanshtripathi298-afk&theme=tokyo-night&hide_border=true)
 
 ---
 
@@ -147,6 +147,7 @@ CGPA: 8.8 | 2023
 
 I'm always interested in connecting with developers, exploring innovative ideas and collaborating on interesting technology projects.
 
-\<p align="center">   \<a href="mailto\:shivansh.tripathi298\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://github.com/shivanshtripathi298-afk](https://github.com/shivanshtripathi298-afk)">     \<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivansh.tripathi298@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shivanshtripathi298-afk)
 
-\<p align="center">   \<i>"Building with curiosity. Learning with purpose. Creating with impact."\</i> \</p>
+*Building with curiosity. Learning with purpose. Creating with impact.*
