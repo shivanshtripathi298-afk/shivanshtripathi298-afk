@@ -4,9 +4,6 @@
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+useful+software+and+AI+solutions;Turning+data+into+actionable+insights;Exploring+AI%2C+ML+and+Full+Stack+Development;Always+learning.+Always+building.)
 
-![Profile Views](https://komarev.com/ghpvc/?username=shivanshtripathi298-afk&label=Profile%20Views&color=0e75b6&style=flat)
-![Followers](https://img.shields.io/github/followers/shivanshtripathi298-afk?label=Followers&style=flat&color=blue)
-
 ---
 
 ## 🚀 About Me
