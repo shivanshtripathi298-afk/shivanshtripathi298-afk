@@ -124,12 +124,6 @@ A browser-based coding environment with an interactive editor and online code ex
 
 ---
 
-## 📈 Contribution Activity
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=shivanshtripathi298-afk&theme=tokyo-night&hide_border=true)
-
----
-
 ## 🎓 Education
 
 **Bachelor of Technology – Electrical and Electronics Engineering**
